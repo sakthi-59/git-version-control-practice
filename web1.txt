@@ -1,0 +1,2 @@
+data science is nothing without statistics
+artificial intelligence is nothing without ML
